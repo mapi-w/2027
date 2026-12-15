@@ -20,7 +20,7 @@ When are the next steps (updated)
 - Paper: Jan 15, 2026
 - Bidding: Jan 18, 2026
 - Notification: Jan 25, 2027
-- Presentation: Fev 1, 2027 (UPDATED)
+- Presentation: Fev 1, 2027 (new date - to be confirmed!)
 
 
 Who will submit and review an article
