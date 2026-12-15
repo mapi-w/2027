@@ -40,7 +40,7 @@ The list of students who filled the form indicating their topic preferences AND 
 	
 Students "Alexandre Emanuel Capita", "Diogo Ventura", and "Nilkant Kamble" showed intention to submit, but did not accept the invitation to review from EasyChair.
 
-Hopefully the 2nd seminar, entitled "From Research to Publication: Disseminating Scientific Knowledge", provided some guidance (slides available at mapi.map.edu.pt). To complement it, you can find some guidelines both for writing and for reviewing the publications.
+Hopefully the 2nd seminar, entitled "From Research to Publication: Disseminating Scientific Knowledge", provided some guidance (slides [online](https://mapi.map.edu.pt/pages/seminar-2026-2027#sem2)). To complement it, you can find some guidelines both for writing and for reviewing the publications.
 
 
 

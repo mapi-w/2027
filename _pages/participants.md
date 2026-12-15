@@ -7,7 +7,17 @@ published: true
 hide: false
 ---
 
-All students enrolled in the MAPi Seminar course unit will participate MAPiW.
+All students enrolled in the MAPi Seminar course unit are invited to participate inMAPiW, including:
+
+- Athos Moraes
+- Babak Motamedi
+- Bruno Jardim
+- Diogo Cruz
+- Henrique Romão
+- Isse Hassan Sheikh Nur
+- Nora Kovacs
+- Pedro Silva
+- Rodrigo Alves
 
 <!-- 
   - _Student 1_
