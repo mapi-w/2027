@@ -22,6 +22,12 @@ When are the next steps (updated)
 - **Notification:** Jan 25, 2027
 - **Presentation:** Fev 1, 2027 (new date - to be confirmed!)
 
+"Bidding" means that you will receive an email from EasyChair asking you to select which papers you would prefer to review. This will then be used by the organisers to assign two papers each to review.
+
+Submission is already open, which means you can already submit an abstract and/or a paper (and later update it if needed). You should select the role of "author" to submit, and the role of "PC member" to review. Recall the link
+
+ - https://easychair.org/conferences/?conf=mapiw2027
+ 
 
 Who will submit and review an article
 ====
