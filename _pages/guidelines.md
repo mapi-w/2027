@@ -74,14 +74,19 @@ When providing a review, please follow the template below. Take this into accoun
 (Provide a small summary in your own words.)
 
 == General overview ==
-(Provide the key reasons why the paper should be accepted and describe aspects that could be improved. It should cover "quality of technical content", "originality", "clarity of presentation", "coverage of related work", and "fit with MAPiW".)
+(Provide the key reasons why the paper should be accepted and describe aspects
+ that could be improved. It should cover "quality of technical content",
+ "originality", "clarity of presentation", "coverage of related work", and "fit
+ with MAPiW".)
 
 == Overall rank ==
 (Select one rank among: strong reject, reject, borderline, accept, strong accept.)
 
 == Confidence level ==
-(Given the topic of the paper and your background, what is your level of confidence in your review: low, medium, or high.)
+(Given the topic of the paper and your background, what is your level of
+ confidence in your review: low, medium, or high.)
 
 == Detailed review to the authors ==
-(Provide more technical feedback to the authors about possible points to improve, suggestions, typos, etc.)
+(Provide more technical feedback to the authors about possible points to improve,
+ suggestions, typos, etc.)
 ```
